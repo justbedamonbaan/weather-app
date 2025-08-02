@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.app {
+  font-family: sans-serif;
+  text-align: center;
+  padding-top: 10px;
+  min-height: 100vh;
+  transition: background 0.5s, color 0.5s;
+}
+
+.darkModeButtonContainer{
+  display: flex;
+  justify-content: flex-end;
+  margin: 1rem 2rem 1rem 1rem;
+}
+
+.light{
+    background: #FAF7F3;
+    color: #DCC5B2;
+}
+
+.light input,
+.light button,
+.light .weatherDisplay{
+    background: #DCC5B2;
+    color: white;
+}
+
+.light button:hover {
+  background: #D9A299;
+}
+
+.dark{
+    background-color: #1E1B18;
+    color: #E4D6C5;
+}
+
+.dark input,
+.dark button,
+.dark .weatherDisplay{
+    background-color: #3C322B;
+    color: #E4D6C5;
+}
+
+.dark button:hover {
+  background-color: #5C4A42;
+}
+
+input {
+  padding: 0.5rem;
+  width: 250px;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: 1px solid;
+  margin: 1rem 1rem 0 0;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.weatherDisplay {
+
+  padding: 1.5rem;
+  border-radius: 12px;
+  max-width: 400px;
+  margin: 2rem auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.weatherDisplay img {
+  width: 100px;
+}
+
+.weatherDisplay p {
+  margin: 0.5rem 0;
+}
+
+.notFound {
+  margin-top: 8rem;
+  font-size: 28px;
+}
+
+.loading {
+  margin-top: 1rem;
+  font-size: 18px;
+}
